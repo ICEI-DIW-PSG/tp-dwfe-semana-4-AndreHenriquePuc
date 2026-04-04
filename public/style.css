@@ -145,5 +145,59 @@ h4{
     margin-bottom: 15px;
 }
 
+form{
+    width: 550px;       
+    margin-left: 700px;
+    margin-top: 30px;
+    padding: 20px;
+    color: white;
+}
+
+form .inputText{
+    display: block;
+    width: 80%;
+    margin-top: -30px;
+    box-sizing: border-box;
+    background-color: #242424;
+    color: white;
+    border-radius: 15px;
+}
+
+form .inputCheck{
+    display: inline-block;
+    margin-top: 15px;
+    margin-left: 5%;
+    width: auto;
+    margin-right: 5px;
+    color:white;
+    background-color: #242424;
+}
+
+form h5{
+    color: white;
+    text-align: left;
+    font-size: 30px;
+}
+
+form .ColocarParaBaixo{
+    color: white;
+    text-align: left;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+form button{
+   display: block;
+    margin-top: 30px;
+    margin-left: 120px;
+    margin-right: auto;
+    width: 230px;
+    height: 50px;
+    font-size: 30px;
+    background-color: #242424;
+    color: #72F2F2;
+}
+
+
 
 
