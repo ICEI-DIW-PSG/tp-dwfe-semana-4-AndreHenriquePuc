@@ -3,6 +3,117 @@ body {
     position: relative;
 }
 
+.Cabeçalho{
+    background-color: #000000;
+    width: 100%; 
+    top: 0;
+    padding-bottom: 30px;
+    height: 150px;
+    display: block;
+    position: fixed;
+    z-index: 1000;
+}
+
+.Cabeçalho .imgLogo{
+    width: 15%;
+}
+
+.Cabeçalho .imgLogo2{
+    width: 15%;
+    margin-left: -70px; 
+    position: relative;
+}
+
+.Cabeçalho .Navegação{
+    display: inline-block;
+    color: #72F2F2;
+    position: relative;
+    margin-left: 120px;
+    top: -50px;
+    font-size: 400%;
+    
+}
+
+.Navegação ul{
+   padding: 0;
+   margin: 0;
+   list-style-type: none;
+}
+
+.Navegação ul li{
+    display: inline-block;
+    margin-right: 30px; 
+    
+}
+
+main{
+    background-color: #313131;
+    height: auto;
+    padding-top: 160px;
+}
+
+main h1{
+    color: white;
+    text-align: center;
+    font-size: 80px;
+    display: block;
+    margin-bottom: 0;
+}
+
+main h3{
+    color: white;
+    text-align: center;
+    margin-top: 0;
+    padding-bottom: 80px;
+    border-bottom: 5px solid #72F2F2;
+    width: 1710px;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+.Container{
+    display: inline-block;
+    align-items: center;
+    margin-top: 50px;
+    width: 80%;
+    margin-left: 5%;
+    height: auto; 
+}
+
+.Container .xbox{
+    width: 400px;
+    align-items: center; 
+    display: block;
+    
+}
+
+.Container .Crimison{
+    margin-top: -180px;
+    width: 400px;
+    align-items: center; 
+    display: block;
+
+}
+
+.Container .Real{
+    margin-top: -150px;
+    width: 400px;
+    align-items: center; 
+    display: block;
+}
+
+.Container .texto{
+    width: 60%;
+    margin-left: 35%;
+    position: relative;
+    bottom: 360px;
+    font-size: 25px;
+    color: white;
+    z-index: 1;
+    
+}
+
 
 
 
