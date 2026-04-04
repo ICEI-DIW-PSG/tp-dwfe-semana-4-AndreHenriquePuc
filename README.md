@@ -9,19 +9,20 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: André Henrique Braga Dias
+- Matricula: 912150
+- Proposta de projeto escolhida: Site de Notícias de Jogos
+- Breve descrição sobre seu projeto: Meu site possui o proposito de compartilhar de maneira rapida e fácil o acesso as notícias e informações que ocorrem dentro do mundo dos jogos.
 
 
 ## Print do(s) wireframe(s) criado
 > Sugestão, use o Excalidraw para isso. Utilize esse [template básico](https://excalidraw.com/#json=LU-8hwcQEwzk11FwO8Opo,qPU9K6cNUEzlXzwOuKMIlQ) para você começar.
 
-
-<<  COLOQUE A IMAGEM AQUI >>
-
-
+![alt text](<public/Captura de tela 2026-04-01 123434.png>)
+   
 ## Print da home-page criada
 
-<<  COLOQUE A IMAGEM AQUI >>
+![alt text](<public/Captura de tela 2026-04-01 123529.png>)
+
+   
+

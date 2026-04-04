@@ -3,17 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>LevelUp</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
+    <header class="Cabeçalho">
         <img class="imgLogo" src="ControleLogo.gif" alt="">
         <img class="imgLogo2" src="LevelUplogo.png" alt=""> 
-        <h1>Home  |  Notícias  |  Jogos</h1>
+        <nav class="Navegação">
+            <ul>
+                <li>Games</li>
+                <li>Notícias</li>
+                <li>Tecnologia</li>
+            </ul>
+        </nav>     
     </header>
     <main>
+        <h1>"Últimas Notícias"</h1>
+        <h3>Fique por dentro das notícias do mundo dos jogos</h3>
+
+        <article class="Container">
+            <img class="xbox" src="XboxNoticias.png" alt="">
+            <h2 class="texto">Brasil fora do Recurso da Xcloud:</h2>
+            <p class="texto">O Xbox Cloud Gaming anunciou um aumento nos preços de assinatura, mas o Brasil acabou ficando de fora da nova atualização técnica. Enquanto outros países já podem testar a resolução 1440p para uma imagem mais nítida, os jogadores brasileiros continuam limitados ao Full HD. A falta desse recurso gera frustração na comunidade, que esperava uma melhoria na qualidade do streaming acompanhando o novo valor. Por enquanto, o foco da Microsoft no país segue na estabilidade dos servidores em vez de alta resolução.</p>
+            <img src="CrimisonNoticias.png" alt="" class="Crimison">
+            <h2 class="texto">Crimison Desert explode em vendas:</h2>
+            <p class="texto">O RPG de ação Crimson Desert alcançou uma marca histórica ao vender mais de 2 milhões de cópias em apenas 24 horas após o seu lançamento oficial. O título da Pearl Abyss superou todas as expectativas da indústria, consolidando-se como um dos maiores sucessos de vendas imediatas da nova geração. Com visuais impressionantes e um combate refinado, o jogo rapidamente dominou o topo dos mais jogados em diversas plataformas.</p>
+            <img src="PS5.jpg" alt="" class="Real">
+            <h2 class="texto">Novos focos do Xbox: </h2>
+            <p class="texto">Phil Spencer, chefe do Xbox, revelou que o PS5 e o sucessor do Switch serão pilares estratégicos para a marca no futuro. A ideia é expandir o alcance de seus jogos, levando títulos exclusivos para os consoles da Sony e da Nintendo. Essa mudança marca uma nova era multiplataforma, priorizando o acesso do jogador em vez da exclusividade de hardware.</p>
+        </article>
+        <section class="Seção">
+            <h2 class="cor">Confira também:</h2>
+            <img src="ListaGames.jpg" alt="" class="sectImg">
+            <img src="ExChefe.jpg" alt="" class="sectImg">
+            <img src="Preço.jpg" alt="" class="sectImg">
+        </section>
+        <br>
+
+        <h4>Ajude nos a saber mais sobre você:</h4>
         
+        <form action="#">
+            <h5>Qual o seu jogo favorito?</h5>
+            <input type="text" class="inputText">
+            <h5>Quando você começou a jogar?</h5>
+            <input type="text" class="inputText">
+            <h5 class="ColocarParaBaixo">Qual sua plataforma de jogos?</h5>
+            <input type="checkbox" name="PC" class="inputCheck">PC<br>
+            <input type="checkbox" name="Xbox" class="inputCheck">Xbox<br>
+            <input type="checkbox" name="Playstation" class="inputCheck">Playstation<br>
+            <input type="checkbox" name="Nintendo" class="inputCheck">Nintendo<br>
+            <input type="checkbox" name="Mobile" class="inputCheck">Mobile<br>
+            <button type="submit">Enviar</button>
+        </form>
     </main>
+    <footer class="Rodapé">
+        <p>© 2026 LevelUp. Todos os direitos reservados.</p>
+    </footer>
 </body>
 </html>
